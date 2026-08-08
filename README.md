@@ -27,7 +27,11 @@ Dashboard Development
 Interactive Filters
 KPI Visualization
 # Dashboard Features
+## 📊 Tableau Dashboard
 
+The following dashboard provides an interactive analysis of fake and genuine job postings, including fraud patterns by industry, employment type, and required experience.
+
+![Fake Job Posting Fraud Detection Dashboard](https://raw.githubusercontent.com/Ezhilarasi-123/Fake-Job-Posting-Fraud-Detection-Dashboard/main/Screenshot%202026-08-02%20152847.png)
 The dashboard includes the following visualizations:
 
 1. Genuine vs. Fraudulent Job Posting Split
@@ -70,7 +74,11 @@ The Tableau dashboard provides an interactive interface where users can use filt
 Dashboard Preview:
 
 Add your Tableau dashboard screenshot here.
+## 📊 Tableau Dashboard
 
+The following dashboard provides an interactive analysis of fake and genuine job postings, including fraud patterns by industry, employment type, and required experience.
+
+![Fake Job Posting Fraud Detection Dashboard](https://raw.githubusercontent.com/Ezhilarasi-123/Fake-Job-Posting-Fraud-Detection-Dashboard/main/Screenshot%202026-08-02%20152847.png)
 # Key Insights
 
 The analysis provides a visual understanding of fraudulent job posting patterns and helps identify areas where suspicious job advertisements may be more common.
