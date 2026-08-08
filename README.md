@@ -6,6 +6,14 @@ The Fake Job Posting Fraud Detection Dashboard is a Tableau-based data analytics
 The project analyzes job posting data to understand the differences between genuine and fraudulent job postings and identify patterns related to industry, employment type, required experience, and other job attributes.
 
 An interactive Tableau dashboard was developed to transform the analyzed data into meaningful visual insights.
+## Project Files
+
+### Tableau Packaged Workbook
+
+The complete Tableau dashboard is available as a packaged workbook (`.twbx`).
+
+ **[Download Tableau Workbook](https://github.com/Ezhilarasi-123/Fake-Job-Posting-Fraud-Detection-Dashboard/raw/main/majorproject%20taleau.twbx)**
+
 
 # Project Objective
 
